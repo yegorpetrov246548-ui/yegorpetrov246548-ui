@@ -21,5 +21,5 @@ BI-аналитик с опытом в превращении данных в б
 
 📫 Как со мной связаться
 
-- [Telegram](ссылка)
+- [Telegram](https://t.me/p_georgii_r)
 - Email: yegor.petrov246548@yandex.ru
